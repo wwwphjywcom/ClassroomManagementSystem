@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StudentClient/StudentClient.csproj" />
+  <Project Path="TeacherClient/TeacherClient.csproj" />
+</Solution>
